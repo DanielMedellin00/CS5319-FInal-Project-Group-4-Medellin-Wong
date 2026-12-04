@@ -1,0 +1,146 @@
+{
+  "party": [
+    {
+      "name": "CHILLON",
+      "hp": 50,
+      "mp": 50,
+      "actions": [
+        "SUCKA_PUNCH",
+        "HEAL",
+        "ROUND_HOUSE"
+      ],
+      "sprite": "party/member1_walk.png"
+    },
+    {
+      "name": "KILLO",
+      "hp": 70,
+      "mp": 30,
+      "actions": [
+        "FIREBALL",
+        "FIRE_FIST",
+        "POKE"
+      ],
+      "sprite": "party/member2_walk.png"
+    },
+    {
+      "name": "Z",
+      "hp": 45,
+      "mp": 45,
+      "actions": [
+        "SLASH",
+        "GOLD_RUSH",
+        "CHAIN_CHOP",
+        "HEAL_ALL"
+      ],
+      "sprite": "party/member3_walk.png"
+    },
+    {
+      "name": "NANA",
+      "hp": 25,
+      "mp": 70,
+      "actions": [
+        "FIREBALL",
+        "HEAL_ALL",
+        "ICE_SPIKE"
+      ],
+      "sprite": "party/member4_walk.png"
+    }
+  ],
+  "enemies": [
+    {
+      "name": "Demon",
+      "hp": 50,
+      "mp": 0,
+      "actions": [
+        "TRIPLE_CLAW",
+        "MASK_BITE"
+      ],
+      "map": {
+        "sheet": "enemies/demon_sheet.png",
+        "frameWidth": 24,
+        "frameHeight": 32,
+        "directional": true
+      },
+      "battle": {
+        "sheet": "enemies/demon_sheet.png",
+        "x": 0,
+        "y": 64,
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "columns": 4,
+        "frames": {
+          "IDLE_A": 0,
+          "IDLE_B": 1,
+          "ATTACK_1": 2,
+          "HURT": 3
+        }
+      }
+    },
+    {
+      "name": "Knight",
+      "hp": 100,
+      "mp": 12,
+      "actions": [
+        "DOUBLE_SLASH",
+        "WITHERED_SWEEP",
+        "SLASH"
+      ],
+      "map": {
+        "sheet": "enemies/knight_sheet.png",
+        "frameWidth": 24,
+        "frameHeight": 32,
+        "directional": true
+      },
+      "battle": {
+        "sheet": "enemies/knight_sheet.png",
+        "x": 0,
+        "y": 64,
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "columns": 4,
+        "frames": {
+          "IDLE_A": 0,
+          "IDLE_B": 1,
+          "ATTACK_1": 2,
+          "HURT": 3
+        }
+      }
+    },
+    {
+      "name": "Goggle Head",
+      "hp": 250,
+      "mp": 40,
+      "boss": true,
+      "actions": [
+        "GOGGLE_BEAM",
+        "GRIN_CRUSH",
+        "MIND_WAVE"
+      ],
+      "map": {
+        "sheet": "enemies/boss_sheet.png",
+        "frameWidth": 48,
+        "frameHeight": 48,
+        "directional": false
+      },
+      "battle": {
+        "sheet": "enemies/boss_sheet.png",
+        "x": 0,
+        "y": 48,
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "columns": 4,
+        "frames": {
+          "IDLE_A": 0,
+          "IDLE_B": 1,
+          "WINDUP": 2,
+          "ATTACK_1": 3,
+          "ATTACK_2": 4,
+          "ATTACK_3": 5,
+          "HURT": 6,
+          "DEFEATED": 7
+        }
+      }
+    }
+  ],
+  "_help": "Enemy 'map' = overworld sheet (directional sheets use 4 directions x 2 walk frames). 'battle' = where the battle frames are on the sheet: x/y of the first frame, frame size, frames per row, and which frame number is each pose. Missing poses fall back: WINDUP->IDLE_B, ATTACK_2/3->ATTACK_1, DEFEATED->HURT."
+}
