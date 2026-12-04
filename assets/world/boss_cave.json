@@ -1,0 +1,32 @@
+{
+  "_help": "The boss cave under the hole. The light shaft (top-left) takes you back up.",
+  "ground": "world/boss_cave_ground.png",
+  "above": "world/boss_cave_above.png",
+  "collision": "world/boss_cave_collision.csv",
+  "playerStart": {
+    "col": 5,
+    "row": 7,
+    "facing": "DOWN"
+  },
+  "enterMessage": "You dropped through the hole into a cold, humming cave... Something is watching you.",
+  "enemies": [
+    {
+      "type": "Goggle Head",
+      "col": 23,
+      "row": 13,
+      "stationary": true
+    }
+  ],
+  "warps": [
+    {
+      "col": 4,
+      "row": 3,
+      "width": 3,
+      "height": 2,
+      "toArea": "forest_village",
+      "toCol": 46,
+      "toRow": 12,
+      "facing": "DOWN"
+    }
+  ]
+}

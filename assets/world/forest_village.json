@@ -1,0 +1,56 @@
+{
+  "_help": "One file per map area. col/row are TILE positions in the collision CSV (row 0 = top). Enemy 'type' must match an enemy name in battle/characters.json. A warp sends you to another area when you step on its rectangle of WARP (3) tiles.",
+  "ground": "world/forest_village_ground.png",
+  "above": "",
+  "collision": "world/forest_village_collision.csv",
+  "playerStart": {
+    "col": 27,
+    "row": 33,
+    "facing": "UP"
+  },
+  "enterMessage": "",
+  "enemies": [
+    {
+      "type": "Demon",
+      "col": 10,
+      "row": 5
+    },
+    {
+      "type": "Demon",
+      "col": 18,
+      "row": 19
+    },
+    {
+      "type": "Demon",
+      "col": 36,
+      "row": 27
+    },
+    {
+      "type": "Knight",
+      "col": 48,
+      "row": 14
+    },
+    {
+      "type": "Knight",
+      "col": 30,
+      "row": 8
+    },
+    {
+      "type": "Knight",
+      "col": 44,
+      "row": 24
+    }
+  ],
+  "warps": [
+    {
+      "col": 47,
+      "row": 7,
+      "width": 7,
+      "height": 5,
+      "toArea": "boss_cave",
+      "toCol": 5,
+      "toRow": 7,
+      "facing": "DOWN"
+    }
+  ]
+}
